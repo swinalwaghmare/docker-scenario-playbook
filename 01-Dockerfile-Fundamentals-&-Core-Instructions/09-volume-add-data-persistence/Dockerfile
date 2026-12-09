@@ -1,6 +1,6 @@
 FROM postgres:15-alpine
 
-VOLUME [ "/data" ]
+VOLUME [ "/var/lib/postgresql/data", "var/log/postgresql" ]
 
 ENV POSTGRES_DB=mydb
 ENV POSTGRES_USER=myuser
