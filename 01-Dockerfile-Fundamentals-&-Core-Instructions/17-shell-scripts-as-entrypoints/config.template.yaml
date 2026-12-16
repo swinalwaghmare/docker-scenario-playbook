@@ -1,0 +1,2 @@
+environment: ${APP_ENV}
+db_note: "price is $5, not a variable"
